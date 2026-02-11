@@ -1,0 +1,42 @@
+# ---- Binaries ----
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/smart-todo-mcp
+
+# ---- Build output ----
+/bin/
+/dist/
+/out/
+
+# ---- Test ----
+*.test
+*.out
+coverage.html
+coverage.txt
+
+# ---- Go workspace / vendor ----
+vendor/
+
+# ---- IDE / Editor ----
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Environment / secrets ----
+.env
+.env.local
+config.local.yaml
+
+# ---- Database files ----
+*.db
+*.db-journal
+*.db-wal
